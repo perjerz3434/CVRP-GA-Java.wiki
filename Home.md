@@ -33,13 +33,11 @@ The main objective of the project is to write a program that answer the question
 ### Model formulation with notation description
 
 • Objective(s)
- 
+- (We need someone to tell us)
 • Decision Variable(s)
- 
+ (We need someone to tell us)
 • Constraint 
-
-In the formula : { r = ,...,1 RrgG } is a series of aggregations of distribution centre in the place R (this essay only has one); { NRRihH } i ,...1 ++= is a series of clients’ aggregations in the place N ; {} } {HGS is the combination of all distribution centers and clients. { k = ,...1 KkvV } is travel vehicle k ’s aggregation; qi is the demand amount of client ( ) ∈ Hii ; Wk is travel vehicle k ’s loading capacity; dij is the linear distance from clienti to client j ; Dk is the travel vehicle k ’s maximum travel mileage. ling
-
+(We need someone to tell us)
 
 ### Input data
  
