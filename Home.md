@@ -2,6 +2,7 @@
 3/12/2015 9:10 PM
 ### Capacitated Vehicle Routing Problem Using Genetic Algorithm
 Siwat 	Kaolueng 		Coder              3rd year Computer Engineering KMUTT Student
+
 Rak 	Suwannarak		Conclusion Reporter 3rd year Computer Engineering KMUTT Student
 
 ### Project description and scope 
