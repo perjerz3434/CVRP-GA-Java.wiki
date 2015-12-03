@@ -45,7 +45,7 @@ All possible route is 11 x 10 x 9 x 8 x 7 x 6 x 5 x 4 x 3 x 2 x 1 (11!) = 39,916
 All possible route is 12 x 11 x 10 x 9 x 8 x 7 x 6 x 5 x 4 x 3 x 2 x 1 (11!) = 479,001,600 routes
 
 ### Algorithms and parameters setting
-**## Algorithm **
+Algorithm
 Using Genetic Algorithm to solve the problem.
 Parameters setting
 ❏	In the first generation, the paths (chromosome) are randomly generated. The population for each generation is 100. This number can be adjusted.
@@ -84,13 +84,7 @@ Clear next generation, routes and costs
 Crossover
 - randomly pick 2 paths from current population and crossover by PMX methods, then put it in the next generation. It also depends on crossrate.
 ### Experimental results : Quality of the Solutions
-#	Cost	Route	Time (s)
-		Car 1	Car 2	
-1	590	[0, 2, 7, 4, 0], [0, 10, 0] 	[0, 3, 8, 9, 5, 0], [0, 1, 6, 0]	0.093
-2	580	[0, 4, 7, 2, 0], [0, 10, 0]	[0, 3, 8, 0], [0, 1, 6, 5, 9, 0]	0.082
-3	604	[0, 2, 5, 9, 6, 0], [0, 1, 0]	[0, 3, 8, 0], [0, 10, 7, 4, 0]	0.079
-4	597	[0, 9, 2, 7, 4, 0], [0, 1, 5, 0]	[0, 3, 8, 0, 6], [0, 10, 0] 	0.096
-5	612	[0, 10, 0] [0, 1, 6, 5, 9]	[0, 3, 8, 0], [0, 7, 2, 4, 0]	0.071
+![](https://github.com/perjerz3434/CVRP-GA-Java/blob/master/Image/Table1.PNG)
 
 ### Example Evolution for each generations
 
@@ -121,19 +115,7 @@ In the aspect of CPU time, the differences are highly significant. The CPU time 
 From the result if we increase number of generation or number of population. We will reach to Optimum solution
 
 
-Method (Problem Size)	Fitness	Route	Time(s)
-Brute Force(10!)	562	[0, 4, 7, 2, 9, 5, 0, 10, 0, 3, 8, 0, 1, 6, 0]	0.874
-Brute Force(11!)	580	[0, 4, 7, 2, 9, 5, 0, 10, 0, 3, 11, 8, 0, 1, 6, 0]	8.421
-Brute Force(12!)	640	[0, 4, 7, 2, 9, 5, 0, 10, 12, 0, 3, 11, 8, 0, 1, 6, 0 ]	90.697
-GA(10!)#1	562	[0, 4, 7, 2, 9, 5, 0, 10, 0, 3, 8, 0, 1, 6, 0]	0.639
-GA(10!)#2	580	[0, 9, 5, 2, 4, 7, 0, 10, 0, 3, 8, 0, 1, 6, 0]	0.685
-GA(10!)#3	579	[0, 6, 1, 5, 9, 0, 3, 8, 0, 2, 7, 4, 0, 10, 0]	0.623
-GA(11!)#1	598	[0, 4, 7, 2, 0, 1, 6, 5, 9, 0, 3, 11, 8, 0, 10, 0]	0.634
-GA(11!)#2	580	[0, 4, 7, 2, 9, 5, 0, 10, 0, 3, 11, 8, 0, 1, 6, 0]	0.542
-GA(11!)#3	603	[0, 4, 7, 2, 0, 10, 0, 3, 11, 8, 6, 0, 1, 5, 9, 0]	0.539
-GA(12!)#1	663	[0, 4, 7, 2, 0, 10, 12, 0, 3, 11, 8, 0, 1, 5, 9, 6, 0]	0.58
-GA(12!)#2	670	[0, 4, 7, 2, 6, 10, 12, 0, 3, 11, 8, 0, 1, 5, 9, 0]	0.623
-GA(12!)#3	670	[0, 10, 12, 9, 5, 0, 2, 7, 4, 0, 3, 8, 11, 0, 1, 6, 0]	0.6
+![](https://github.com/perjerz3434/CVRP-GA-Java/blob/master/Image/Table.PNG)
 
 ![](https://github.com/perjerz3434/CVRP-GA-Java/blob/master/Image/Fitness.PNG)
  
