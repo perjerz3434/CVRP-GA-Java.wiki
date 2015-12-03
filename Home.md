@@ -111,9 +111,7 @@ In the aspect of CPU time, the differences are highly significant. The CPU time 
 
 
 ### Verification
-	Our group use Brute force to verify the answer. Because Brute force approach can be used to find minimum cost by access all possible solutions. Number of possible solution is determined by problem size equation.
-
-
+Our group use Brute force to verify the answer. Because Brute force approach can be used to find minimum cost by access all possible solutions. Number of possible solution is determined by problem size equation.
 
 ### Result discussion
 
